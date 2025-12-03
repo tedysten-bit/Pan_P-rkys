@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Párky od Franka | Školní projekt</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* Jediné nutné CSS: Odsazení, aby fixní menu nezakrývalo nadpisy */
+        body {
+            padding-top: 56px; /* Výška navigační lišty */
+        }
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ccc; /* Aby bylo vidět, kde sekce končí */
+        }
+        /* Zajištění, aby scrollspy skákal přesně na nadpis */
+        section {
+            scroll-margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#hlavniMenu" data-bs-offset="100" tabindex="0">
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary fixed-top" id="hlavniMenu">
+        <div class="container">
+            <a class="navbar-brand" href="#">Párky od Franka</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigaceObsah">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navigaceObsah">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#domu">Úvod</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#onas">O nás</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fotky">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="domu" class="bg-light text-center py-5">
+        <div class="container">
+            <h1 class="display-4">Vítejte u Pana Párkyse</h1>
+            <p class="lead">Miluju Párkys</p>
+            <hr class="my-4">
+            <p>Vítej na stránkách Pana Párkyse viz menu níže</p>
+        </div>
+    </section>
+
+    <section id="onas">
+        <div class="container">
+            <h2 class="mb-4">Ňáké info</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Vítejte v naší restauraci Pan Párkys. Již od roku 2038 jsme světová jednička přes Párkyse</p>
+                    <p>Náš zakladatel Pan Párkys měl rád párky a proto založil restauraci na párky.</p>
+                    <p>Máme otevřeno každý den, protože Párkys by se měl jíst každý den. Naše ingredience jsou hlavně párky a sem tam nějakej rohlík.</p>
+                    <p>Věříme, že si u nás vyberete něco na zub, protože co jiného si dát než Pana Párkyse!</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn11.bigcommerce.com%2Fs-tkbrrf956c%2Fimages%2Fstencil%2Foriginal%2Fproducts%2F48048%2F49979%2FKE119H-7_1400x__02411.1678090557.jpg&f=1&nofb=1&ipt=bba99345ae8f0cd7a94b76d0f2dd3f52b8a210ff88de2fdb9140eaff775c3716" class="img-thumbnail" alt="Náš stánek">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-light">
+        <div class="container">
+            <h2 class="mb-4">Párkys menys</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthumbs.dreamstime.com%2Fb%2Fhot-dog-isolated-transparent-background-341519717.jpg&f=1&nofb=1&ipt=0667ae3064a999f68d1a6df1187afe0842fadc6a713df0d6f73b378ca1c398a5" class="card-img-top" alt="Klasik">
+                        <div class="card-body">
+                            <h5 class="card-title">Párkys klasikos</h5>
+                            <p class="card-text">Párkys, rohlíkys, hořčice nebo kečup.</p>
+                            <p class="fw-bold">Cena: 80 Kč</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fb4l2bxeeS_U%2Fmaxresdefault.jpg&f=1&nofb=1&ipt=b61159df0a6609d0b81a4c0a4c4438a0b5a3fdc45b934de5bb5a377848c994fb" class="card-img-top" alt="Chilli">
+                        <div class="card-body">
+                            <h5 class="card-title">Párkys sýros</h5>
+                            <p class="card-text">Párkys klsikos ale se sýrem</p>
+                            <p class="fw-bold">Cena: 100 Kč</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.tensorartassets.com%2Fcdn-cgi%2Fimage%2Fanim%3Dtrue%2Cw%3D2560%2Cf%3Djpeg%2Cq%3D85%2Fposts%2Fimages%2F650672066554620319%2F3d1cce85-d6a0-4cb9-a1ec-bf7557c600bd.jpg&f=1&nofb=1&ipt=ddcb5a9779cb8e96916b28509fd252329c50df326c3405d317e7a3933f01eff5" class="card-img-top" alt="Special">
+                        <div class="card-body">
+                            <h5 class="card-title">Párkys crazy style</h5>
+                            <p class="card-text">Šílený Párkys, který lze objednat jen na svátek hump day</p>
+                            <p class="fw-bold">Cena: 100 Kč</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-4">
+                <h4>Pan Pitíks</h4>
+                <ul>
+                    <li>Kofča - 50 Kč</li>
+                    <li>Voda - zadarmo když piješ z kohoutku</li>
+                    <li>Piwko - 35 Kč</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="fotky">
+        <div class="container">
+            <h2 class="mb-4">Párkys galerie</h2>
+            <div class="row">
+                <div class="col-md-4 col-sm-6 mb-3">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1410548387%2Fcs%2Fvektor%2Fp%25C3%25A1rek-v-rohl%25C3%25ADku-se-slune%25C4%258Dn%25C3%25ADmi-br%25C3%25BDlemi-d%25C3%25A1v%25C3%25A1-palec-nahoru-kreslen%25C3%25A1-postavi%25C4%258Dka.jpg%3Fs%3D612x612%26w%3Dis%26k%3D20%26c%3D6AyEJWo0exb3Vtaf7XLEzj9JUnwgjbRhX5_sDvCx930%3D&f=1&nofb=1&ipt=cae1911209df362b066eda6ae3fef08dfccbabf5599e97a41bb3e63372c31efa" class="img-fluid img-thumbnail gallery-item" alt="Foto 1" data-bs-toggle="modal" data-bs-target="#oknoGalerie">
+                </div>
+                <div class="col-md-4 col-sm-6 mb-3">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fg.denik.cz%2F122%2Fff%2Fshutterstock-2132193045_denik-630.jpg&f=1&nofb=1&ipt=2fa10cbcbb771dea3654550d2c86191a9db08ee68545508f8580d08730b131a9" class="img-fluid img-thumbnail gallery-item" alt="Foto 2" data-bs-toggle="modal" data-bs-target="#oknoGalerie">
+                </div>
+                <div class="col-md-4 col-sm-6 mb-3">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.toprecepty.cz%2Ffotky%2Fclanky_hlavni%2F307021030_2050327265178016_7474970924524570900_n-1-860-484-wide.jpg&f=1&nofb=1&ipt=81105445a59b9ab0d8fa2eba31d12e0db8be4855d408220535d259edea332d9b" class="img-fluid img-thumbnail gallery-item" alt="Foto 3" data-bs-toggle="modal" data-bs-target="#oknoGalerie">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt" class="bg-light">
+        <div class="container">
+            <h2 class="mb-4">Kontaktujte Pana Párka</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">jméno:</label>
+                            <input type="text" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">email:</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Zpráva:</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Odeslat</button>
+                    </form>
+                </div>
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <p><strong>Adresa:</strong><br>
+                    Párkysovská 38<br>
+                    77900 Olomouc </p>
+                    <p><strong>Párkys Telefon:</strong> 123 456 789</p>
+                    <p><strong>Párkys Email:</strong>PanPárkys@wurst.cz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-secondary text-white text-center p-3">
+        &copy; Pan Párkys nashledanou!
+    </footer>
+
+    <div class="modal fade" id="oknoGalerie" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Náhled</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="" id="velkyObrazek" class="w-100">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Najde všechny obrázky s třídou gallery-item
+        var obrazky = document.querySelectorAll('.gallery-item');
+        var velkyObrazek = document.getElementById('velkyObrazek');
+
+        // Pro každý obrázek přidá funkci kliknutí
+        obrazky.forEach(function(img) {
+            img.addEventListener('click', function() {
+                // Zkopíruje cestu k obrázku do modálního okna
+                velkyObrazek.src = this.src;
+            });
+        });
+    </script>
+</body>
+</html>
